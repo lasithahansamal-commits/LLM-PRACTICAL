@@ -68,7 +68,7 @@ The RAG system retrieves relevant information from university documents and uses
 
 - `ingest.py` – Document ingestion
 
-- `rag\_pipeline.py` – Retrieval and response generation
+- `rag_pipeline.py` – Retrieval and response generation
 
 - `app.py` – Streamlit interface
 
@@ -108,17 +108,17 @@ This practical explores AI agents capable of interacting with external tools, re
 
 
 
-- `part\_a\_agent.py`
+- `part_a_agent.py`
 
-- `part\_b\_agent.py`
+- `part_b_agent.py`
 
-- `part\_c\_agent.py`
+- `part_c_agent.py`
 
-- `part\_d\_agent.py`
+- `part_d_agent.py`
 
 
 
-Additional implementation details are available in `README\_Lab06.md`.
+Additional implementation details are available in `README_Lab06.md`.
 
 
 
@@ -132,9 +132,9 @@ Create and activate a Python virtual environment:
 
 ```powershell
 
-py -3.12 -m venv rag\_env
+py -3.12 -m venv rag_env
 
-.\\rag\_env\\Scripts\\Activate.ps1
+.\rag_env\Scripts\Activate.ps1
 
 pip install -r requirements.txt
 
@@ -219,5 +219,6 @@ These practical exercises demonstrate document retrieval, local language model i
 
 
 This repository was developed for academic and educational purposes.
+
 
 
