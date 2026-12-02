@@ -8,4 +8,4 @@ client_secret*.json
 chroma_db/
 agent_files/
 data/
-documents/
+documents/agent_backup.py
