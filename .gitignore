@@ -1,0 +1,11 @@
+rag_env/
+__pycache__/
+credentials.json
+token*.json
+client_secret*.json
+.env
+*.db
+chroma_db/
+agent_files/
+data/
+documents/
