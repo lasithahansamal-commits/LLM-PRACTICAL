@@ -11,3 +11,17 @@ data/
 documents/
 agent_backup.py
 
+
+/agent.py
+/app.py
+/calculator_agent.py
+/calendar_test.py
+/ingest.py
+/part_a_agent.py
+/part_b_agent.py
+/part_c_agent.py
+/part_d_agent.py
+/rag_pipeline.py
+/requirements.txt
+/README_Lab06.md
+/screenshots/0[1-7]_*.png
