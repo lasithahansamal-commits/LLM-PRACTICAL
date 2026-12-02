@@ -1,12 +1,12 @@
-\# PUSL3205 – Large Language Models and Generative AI
+﻿# PUSL3205 – Large Language Models and Generative AI
 
 
 
-\## Practical Portfolio – Lab 05 and Lab 06
+## Practical Portfolio – Lab 05 and Lab 06
 
 
 
-\### Project Overview
+### Project Overview
 
 
 
@@ -14,7 +14,7 @@ This repository contains practical implementations of a Retrieval-Augmented Gene
 
 
 
-\## Lab 05 – RAG Pipeline
+## Lab 05 – RAG Pipeline
 
 
 
@@ -22,59 +22,59 @@ The RAG system retrieves relevant information from university documents and uses
 
 
 
-\### Technologies Used
+### Technologies Used
 
 
 
-\- Python 3.12
+- Python 3.12
 
-\- Ollama
+- Ollama
 
-\- Llama 3.2 (3B)
+- Llama 3.2 (3B)
 
-\- Qwen3 Embedding (0.6B)
+- Qwen3 Embedding (0.6B)
 
-\- LangChain
+- LangChain
 
-\- ChromaDB
+- ChromaDB
 
-\- Streamlit
+- Streamlit
 
-\- PyMuPDF
-
-
-
-\### Main Features
+- PyMuPDF
 
 
 
-\- PDF document ingestion
-
-\- Text chunking
-
-\- Vector embeddings
-
-\- Persistent vector storage
-
-\- Semantic information retrieval
-
-\- Streamlit user interface
+### Main Features
 
 
 
-\### Main Files
+- PDF document ingestion
+
+- Text chunking
+
+- Vector embeddings
+
+- Persistent vector storage
+
+- Semantic information retrieval
+
+- Streamlit user interface
 
 
 
-\- `ingest.py` – Document ingestion
-
-\- `rag\_pipeline.py` – Retrieval and response generation
-
-\- `app.py` – Streamlit interface
+### Main Files
 
 
 
-\## Lab 06 – AI Agents
+- `ingest.py` – Document ingestion
+
+- `rag\_pipeline.py` – Retrieval and response generation
+
+- `app.py` – Streamlit interface
+
+
+
+## Lab 06 – AI Agents
 
 
 
@@ -82,39 +82,39 @@ This practical explores AI agents capable of interacting with external tools, re
 
 
 
-\### Implemented Features
+### Implemented Features
 
 
 
-\- Calculator integration
+- Calculator integration
 
-\- Date and time retrieval
+- Date and time retrieval
 
-\- Notepad integration
+- Notepad integration
 
-\- File management
+- File management
 
-\- System information retrieval
+- System information retrieval
 
-\- SQLite-based persistent memory
+- SQLite-based persistent memory
 
-\- University knowledge retrieval
+- University knowledge retrieval
 
-\- Google Calendar integration
-
-
-
-\### Practical Parts
+- Google Calendar integration
 
 
 
-\- `part\_a\_agent.py`
+### Practical Parts
 
-\- `part\_b\_agent.py`
 
-\- `part\_c\_agent.py`
 
-\- `part\_d\_agent.py`
+- `part\_a\_agent.py`
+
+- `part\_b\_agent.py`
+
+- `part\_c\_agent.py`
+
+- `part\_d\_agent.py`
 
 
 
@@ -122,7 +122,7 @@ Additional implementation details are available in `README\_Lab06.md`.
 
 
 
-\## Installation
+## Installation
 
 
 
@@ -156,7 +156,7 @@ ollama pull qwen3-embedding:0.6b
 
 
 
-\## Running the Applications
+## Running the Applications
 
 
 
@@ -184,7 +184,7 @@ python agent.py
 
 
 
-\## Security and Privacy
+## Security and Privacy
 
 
 
@@ -196,21 +196,21 @@ Users must configure their own Google Calendar credentials and provide appropria
 
 
 
-\## Limitations
+## Limitations
 
 
 
-\- Local CPU processing may increase response time.
+- Local CPU processing may increase response time.
 
-\- Small language models may generate inaccurate responses.
+- Small language models may generate inaccurate responses.
 
-\- Retrieved calendar information may be incorrectly interpreted by the language model.
+- Retrieved calendar information may be incorrectly interpreted by the language model.
 
-\- RAG response quality depends on document quality and retrieval accuracy.
+- RAG response quality depends on document quality and retrieval accuracy.
 
 
 
-\## Conclusion
+## Conclusion
 
 
 
@@ -219,4 +219,5 @@ These practical exercises demonstrate document retrieval, local language model i
 
 
 This repository was developed for academic and educational purposes.
+
 
