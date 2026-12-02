@@ -1,4 +1,4 @@
-import sqlite3
+﻿import sqlite3
 from datetime import datetime
 from pathlib import Path
 import platform
@@ -370,6 +370,8 @@ HumanMessage(content=question)
                 result = selected_tool.invoke(call["args"])
 
                 print("[TOOL RESULT]", result)
+                if call["name"] == "get_calendar_events":
+                    return str(result)
 
                 messages.append(
                     ToolMessage(
