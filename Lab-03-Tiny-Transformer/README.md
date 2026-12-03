@@ -84,3 +84,41 @@ The generated stories have limited coherence due to the small dataset, model siz
 
 This practical developed an understanding of Transformer architectures, tokenization, attention mechanisms, GPU-based training and language model evaluation.
 
+
+
+\## Model Settings Experiment
+
+
+
+The Transformer depth was increased from 2 to 4 layers.
+
+
+
+| Metric | Baseline | Experiment |
+
+|---|---:|---:|
+
+| Layers | 2 | 4 |
+
+| Parameters | 80843 | 147787 |
+
+| Training Loss | 2.1792 | 2.1537 |
+
+| Validation Loss | 2.1921 | 2.1328 |
+
+| Perplexity | 8.9536 | 8.4388 |
+
+| Device | GPU | CPU |
+
+
+
+The four-layer model achieved lower validation loss
+
+and perplexity. However, story coherence remained
+
+limited. The experiment used CPU due to GPU usage
+
+limits. Different execution conditions limit the
+
+fairness of the comparison.
+
