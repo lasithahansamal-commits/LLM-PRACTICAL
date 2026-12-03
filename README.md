@@ -1,224 +1,41 @@
-﻿# PUSL3205 – Large Language Models and Generative AI
+﻿# PUSL3205 - Large Language Models and Generative AI
 
+## P1 - Practical Portfolio
 
+This repository contains practical coursework in Machine Learning, Large Language Models and Generative AI.
 
-## Practical Portfolio – Lab 05 and Lab 06
+## Portfolio Structure
 
+| Lab | Topic | Status |
+|---|---|---|
+| Lab 01 | Sentiment Analysis | Completed |
+| Lab 02 | Generative AI | Pending |
+| Lab 03 | Tiny Transformer | Completed |
+| Lab 04 | Model Fine-Tuning | CPU Implementation |
+| Lab 05 | RAG Pipeline | Completed |
+| Lab 06 | AI Agents | Completed |
 
+## Practical Evidence
 
-### Project Overview
+The lab folders contain relevant source code, notebooks, documentation, screenshots and experimental results.
 
+## Computational Limitations
 
+Some experiments were conducted using CPU execution due to limited GPU availability. Lab 04 used LoRA instead of GPU-based QLoRA.
 
-This repository contains practical implementations of a Retrieval-Augmented Generation (RAG) pipeline and an AI agent developed using locally hosted language models.
+## Final Reflection
 
+[View Final Reflection](FINAL_REFLECTION.md)
 
+## Technologies Used
 
-## Lab 05 – RAG Pipeline
-
-
-
-The RAG system retrieves relevant information from university documents and uses a large language model to generate context-based responses.
-
-
-
-### Technologies Used
-
-
-
-- Python 3.12
-
-- Ollama
-
-- Llama 3.2 (3B)
-
-- Qwen3 Embedding (0.6B)
-
+- Python
+- Google Colab
+- PyTorch
+- Scikit-learn
+- Hugging Face
 - LangChain
-
+- Ollama
 - ChromaDB
-
 - Streamlit
-
-- PyMuPDF
-
-
-
-### Main Features
-
-
-
-- PDF document ingestion
-
-- Text chunking
-
-- Vector embeddings
-
-- Persistent vector storage
-
-- Semantic information retrieval
-
-- Streamlit user interface
-
-
-
-### Main Files
-
-
-
-- `ingest.py` – Document ingestion
-
-- `rag_pipeline.py` – Retrieval and response generation
-
-- `app.py` – Streamlit interface
-
-
-
-## Lab 06 – AI Agents
-
-
-
-This practical explores AI agents capable of interacting with external tools, retrieving information and maintaining persistent memory.
-
-
-
-### Implemented Features
-
-
-
-- Calculator integration
-
-- Date and time retrieval
-
-- Notepad integration
-
-- File management
-
-- System information retrieval
-
-- SQLite-based persistent memory
-
-- University knowledge retrieval
-
-- Google Calendar integration
-
-
-
-### Practical Parts
-
-
-
-- `part_a_agent.py`
-
-- `part_b_agent.py`
-
-- `part_c_agent.py`
-
-- `part_d_agent.py`
-
-
-
-Additional implementation details are available in `README_Lab06.md`.
-
-
-
-## Installation
-
-
-
-Create and activate a Python virtual environment:
-
-
-
-```powershell
-
-py -3.12 -m venv rag_env
-
-.\rag_env\Scripts\Activate.ps1
-
-pip install -r requirements.txt
-
-```
-
-
-
-Install the required Ollama models:
-
-
-
-```powershell
-
-ollama pull llama3.2:3b
-
-ollama pull qwen3-embedding:0.6b
-
-```
-
-
-
-## Running the Applications
-
-
-
-RAG application:
-
-
-
-```powershell
-
-streamlit run app.py
-
-```
-
-
-
-AI agent:
-
-
-
-```powershell
-
-python agent.py
-
-```
-
-
-
-## Security and Privacy
-
-
-
-Google OAuth credentials, authentication tokens, local databases and virtual environment files are excluded from the repository using `.gitignore`.
-
-
-
-Users must configure their own Google Calendar credentials and provide appropriate source documents locally.
-
-
-
-## Limitations
-
-
-
-- Local CPU processing may increase response time.
-
-- Small language models may generate inaccurate responses.
-
-- Retrieved calendar information may be incorrectly interpreted by the language model.
-
-- RAG response quality depends on document quality and retrieval accuracy.
-
-
-
-## Conclusion
-
-
-
-These practical exercises demonstrate document retrieval, local language model integration, tool-based AI agents, persistent memory and external API integration.
-
-
-
-This repository was developed for academic and educational purposes.
-
-
-
+- GitHub
