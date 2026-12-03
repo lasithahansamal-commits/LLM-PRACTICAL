@@ -206,4 +206,7 @@ Through this laboratory session, I developed practical knowledge of:
 
 This laboratory session demonstrated the practical implementation of a RAG-based university AI assistant. The system retrieved relevant document information and generated responses with source references. Further evaluation is required to improve factual accuracy and retrieval quality.
 
+## Practical Evidence
 
+- [RAG Application](screenshots/01_rag_application.png)
+- [Retrieved Sources](screenshots/02_rag_sources.png)
