@@ -185,7 +185,7 @@ def search_memory(keyword: str) -> str:
 def search_university(query: str) -> str:
     """Search the university knowledge base for academic information."""
 
-    db_path = Path(__file__).resolve().parent / "chroma_db"
+    db_path = Path(__file__).resolve().parent.parent / "Lab-05-RAG-Pipeline" / "chroma_db"
 
     if not db_path.exists():
         return "University knowledge base not found."
@@ -214,7 +214,7 @@ SCOPES = [
     "https://www.googleapis.com/auth/calendar.readonly"
 ]
 
-BASE_DIR = Path(__file__).resolve().parent
+BASE_DIR = Path(__file__).resolve().parent.parent
 
 
 def get_calendar_service():
@@ -370,7 +370,7 @@ HumanMessage(content=question)
                 result = selected_tool.invoke(call["args"])
 
                 print("[TOOL RESULT]", result)
-                if call["name"] == "get_calendar_events":
+                if call["name"] in ["get_calendar_events", "save_memory", "search_memory"]:
                     return str(result)
 
                 messages.append(
@@ -405,3 +405,6 @@ while True:
     answer = run_agent(question)
 
     print("\nAgent:", answer)
+
+
+
