@@ -174,3 +174,19 @@ tools, persistent memory, document retrieval
 
 and Google Calendar integration.
 
+
+
+\## Practical Evidence
+
+
+
+\- \[Calculator](screenshots/03\_calculator.png)
+
+\- \[Memory Save](screenshots/04\_memory\_save.png)
+
+\- \[Memory Search](screenshots/05\_memory\_search.png)
+
+\- \[Knowledge Retrieval](screenshots/06\_knowledge\_retrieval.png)
+
+\- \[Google Calendar](screenshots/07\_calendar.png)
+
